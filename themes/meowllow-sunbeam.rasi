@@ -1,0 +1,30 @@
+/* Meowllow Sunbeam — catppuccin-structure */
+
+* {
+  rosewater: #E88E86;
+  flamingo: #E88E86;
+  pink: #E59BCF;
+  mauve: #AB91E4;
+  red: #C94B4B;
+  maroon: #C94B4B;
+  peach: #E88E86;
+  yellow: #E6B450;
+  green: #5FA872;
+  teal: #5EC2B8;
+  sky: #5279C6;
+  sapphire: #7E9CD6;
+  blue: #7E9CD6;
+  lavender: #AB91E4;
+  text: #423F3A;
+  subtext1: #6D6863;
+  subtext0: #8E8982;
+  overlay2: #B0A9A3;
+  overlay1: #B0A9A3;
+  overlay0: #B0A9A3;
+  surface2: #DFD8CF;
+  surface1: #E8E1DA;
+  surface0: #F2ECE4;
+  base: #FDFBF8;
+  mantle: #F9F6F2;
+  crust: #F8F4F0;
+}

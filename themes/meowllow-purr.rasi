@@ -1,0 +1,30 @@
+/* Meowllow Purr — catppuccin-structure */
+
+* {
+  rosewater: #F2B8B2;
+  flamingo: #F2B8B2;
+  pink: #F5C2E7;
+  mauve: #BFA8F6;
+  red: #F26D6D;
+  maroon: #F26D6D;
+  peach: #F2B8B2;
+  yellow: #F8EAA3;
+  green: #8FCFA0;
+  teal: #8EE8E4;
+  sky: #6EA6F6;
+  sapphire: #B4C5ED;
+  blue: #B4C5ED;
+  lavender: #BFA8F6;
+  text: #ECE7EE;
+  subtext1: #D9D4DE;
+  subtext0: #B7B0C0;
+  overlay2: #7A7485;
+  overlay1: #7A7485;
+  overlay0: #7A7485;
+  surface2: #6E687D;
+  surface1: #5C586A;
+  surface0: #4A4557;
+  base: #2B2833;
+  mantle: #24212B;
+  crust: #201E27;
+}

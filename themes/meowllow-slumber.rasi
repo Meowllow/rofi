@@ -1,0 +1,30 @@
+/* Meowllow Slumber — catppuccin-structure */
+
+* {
+  rosewater: #EE99A0;
+  flamingo: #EE99A0;
+  pink: #F5BDE6;
+  mauve: #C7B0F0;
+  red: #E46A6A;
+  maroon: #E46A6A;
+  peach: #EE99A0;
+  yellow: #F9E2AF;
+  green: #8FCF98;
+  teal: #99E1C9;
+  sky: #7FA6F7;
+  sapphire: #9FBCE8;
+  blue: #9FBCE8;
+  lavender: #C7B0F0;
+  text: #F6EDE6;
+  subtext1: #D8D0C8;
+  subtext0: #AFA9B8;
+  overlay2: #6E6A86;
+  overlay1: #6E6A86;
+  overlay0: #6E6A86;
+  surface2: #6E6A86;
+  surface1: #575268;
+  surface0: #4A4553;
+  base: #2A272E;
+  mantle: #242128;
+  crust: #1F1D25;
+}
